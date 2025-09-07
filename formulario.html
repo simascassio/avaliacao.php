@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Média dos alunos</title>
+</head>
+<body>
+    <header id="header">
+         <h1>Calcular média do aluno</h1>
+    </header>
+    <main class="main" >
+        <fieldset id="fset">
+
+    <legend>Formulário de notas</legend id="legend">
+                       
+    <form action="resultado.php" method="post" id="form">
+    <label>Nome do aluno: </label><br>
+    <input type="text" name="nome" required></input><br><br>
+
+    <label>Matricula: </label><br>
+    <input type="text" name="matricula" required></input><br><br>
+
+    <label>Nota 1: </label><br>
+    <input type="number" step="0.01" name="nota1" required></input><br><br>
+
+    <label>Nota 2: </label><br>
+    <input type="number" step="0.01" name="nota2" required></input><br><br>
+    
+    <button type="submit">Calcular Média</button class="button">
+    </form>
+        </fieldset>
+   
+    </main> 
+
+</body>
+</html>
